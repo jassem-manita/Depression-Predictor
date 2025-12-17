@@ -1,0 +1,12 @@
+# Ignore model artifacts and local environments
+model/
+assets/*.joblib
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore helper scripts and tests
+scripts/
+# Note: scripts/ contains dev and test helpers and should not be committed
